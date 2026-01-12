@@ -262,18 +262,6 @@ python test_api.py
 pytest
 ```
 
-## 📈 Roadmap
-
-- [x] Multi-language support (PT, EN, DE, FR, ES)
-- [x] International date and currency formats
-- [x] Unicode name extraction
-- [ ] User authentication & authorization
-- [ ] Redis caching layer
-- [ ] Advanced ML-based extraction
-- [ ] Scheduled batch processing
-- [ ] Email notifications
-- [ ] API rate limiting
-
 ## 🤝 Contributing
 
 This is a portfolio project, but suggestions are welcome!
